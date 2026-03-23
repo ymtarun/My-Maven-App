@@ -32,4 +32,6 @@ pipeline {
                 sh 'java -jar target/My-Maven-App-1.0-SNAPSHOT.jar'
             }
         }
+    }
+}
 
